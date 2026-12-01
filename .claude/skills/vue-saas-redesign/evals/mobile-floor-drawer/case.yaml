@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mobile-floor-drawer
+expected_outcome: |
+  On desktop navigation is a fixed left sidebar; on a phone-width screen it is a hidden drawer opened by an accessible hamburger button that closes on backdrop click, Escape and navigation, with no horizontal overflow.
