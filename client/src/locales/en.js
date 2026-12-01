@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +113,11 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submittedOrders: 'Submitted Orders',
+    submittedNote: 'Restocking orders. Not affected by filters.',
+    leadTime: 'Lead Time',
+    submittedDate: 'Submitted',
+    daysCount: '{count} days',
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -204,6 +210,7 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'
@@ -214,6 +221,37 @@ export default {
     increasing: 'increasing',
     stable: 'stable',
     decreasing: 'decreasing'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget and restock the items with the most urgent forecast demand',
+    budget: 'Available Budget',
+    budgetHint: 'Recommendations update as you adjust the budget',
+    maxBudget: 'Full restock cost',
+    recommendations: 'Recommended Items',
+    noRecommendations: 'Increase the budget to see recommendations',
+    selectedTotal: 'Selected Total',
+    remaining: 'Remaining',
+    overBudget: 'Over budget',
+    itemsSelected: 'Items Selected',
+    longestLeadTime: 'Delivery Lead Time',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    orderPlaced: 'Order {orderNumber} placed. Expected delivery: {date}.',
+    viewOrders: 'View in Orders',
+    orderFailed: 'Could not place the order',
+    table: {
+      select: 'Select',
+      item: 'Item',
+      trend: 'Trend',
+      demand: 'Current / Forecast',
+      unitCost: 'Unit Cost',
+      quantity: 'Quantity',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    }
   },
 
   // Priority
@@ -314,6 +352,7 @@ export default {
   // Common
   common: {
     loading: 'Loading...',
+    retry: 'Retry',
     error: 'Error',
     noData: 'No data available',
     viewDetails: 'View Details',

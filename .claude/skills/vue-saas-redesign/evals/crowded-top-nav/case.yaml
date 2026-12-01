@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: crowded-top-nav
+expected_outcome: |
+  The top nav is replaced by a left sidebar containing every route, the language switcher and profile menu still work from their new location, and the app builds and renders with a modern consistent look.
