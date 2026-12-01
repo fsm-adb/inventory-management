@@ -117,8 +117,7 @@ export default {
       reports: svg('<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/>')
     }
 
-    // Same routes and order as the old top nav. The Reports label was hardcoded
-    // (not translated) in the original and is kept as-is.
+    // Same routes and order as the old top nav.
     const navItems = computed(() => [
       { to: '/', label: t('nav.overview'), icon: icons.overview },
       { to: '/inventory', label: t('nav.inventory'), icon: icons.inventory },
@@ -126,7 +125,7 @@ export default {
       { to: '/spending', label: t('nav.finance'), icon: icons.finance },
       { to: '/demand', label: t('nav.demandForecast'), icon: icons.demand },
       { to: '/restocking', label: t('nav.restocking'), icon: icons.restocking },
-      { to: '/reports', label: 'Reports', icon: icons.reports }
+      { to: '/reports', label: t('nav.reports'), icon: icons.reports }
     ])
 
     const brandInitial = computed(() => (t('nav.companyName') || '').charAt(0))

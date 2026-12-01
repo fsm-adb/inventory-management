@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: demand-view-performance
+expected_outcome: |
+  A Markdown report on Demand.vue that flags getForecastsByTrend() being called repeatedly in the template and as v-for sources (recommend computed grouping), distinguishes cheap template calls from expensive ones, includes file:line evidence and concrete code sketches, and makes no source edits.
